@@ -1,0 +1,8 @@
+Check,Count
+Raw Records,525
+Duplicate Records Removed,25
+Records After Duplicate Removal,500
+Quarantined Records,17
+Final Valid Records,483
+Returned Transactions,39
+Non-Returned Transactions,444

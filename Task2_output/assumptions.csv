@@ -1,0 +1,7 @@
+Decision
+Duplicate records removed
+Invalid records quarantined
+Missing values not imputed
+Returned transactions excluded from sales and profit
+Return rate calculated using all valid transactions
+Category and region names standardized
